@@ -10,6 +10,7 @@ When a change is ready for production, create a GitHub commit, then record its c
 |---|---|---|---|---|
 | `pre-bts-arlington-campaign` | `013e1d5acb2be2b805cd63ddad810033d116f757` | `https://rydelightwebsite-a8v92mimn-rydelight.vercel.app` | Live baseline | Last verified version before the BTS Arlington campaign. Restore this tag if the campaign update must be removed. |
 | `bts-arlington-campaign-2026-08-12` | `eae1afc14221847f2c83f09e273fe4bbc658641c` | `https://rydelightwebsite-c5klqgslg-rydelight.vercel.app` | Live | Adds the Arlington concert campaign, PC sync helper, release registry, and recovery workflow. Verified on `rydelight.com`. |
+| `policy-pages-2026-12-29` | `09b1d92b9c451b138874db4b043bab85d2f8c3ea` | `https://rydelight.com` (Vercel production from `main`) | Live | Adds `/privacy/`, `/terms/`, and `/cancellation/` pages based on the policies published by the booking app; links them from the home footer and both service pages; adds them to the sitemap; clarifies that beverages stocked in the vehicle are included while special requests may carry an additional fee. Rollback: revert this commit or restore `791767e`. |
 
 ## Standard recovery procedure
 
