@@ -428,6 +428,11 @@ export default function ConcertEventTransportationPage() {
             </a>
           </div>
           <p className="mt-8 text-xs leading-5 text-white/75">Independent private black-car service. Final availability and booking details are confirmed in the secure booking flow.</p>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-white/80">
+            <Link href="/privacy/" className="transition hover:text-white">Privacy Policy</Link>
+            <Link href="/terms/" className="transition hover:text-white">Terms &amp; Conditions</Link>
+            <Link href="/cancellation/" className="transition hover:text-white">Cancellation Policy</Link>
+          </div>
         </div>
       </section>
     </main>

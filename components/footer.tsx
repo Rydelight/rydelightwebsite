@@ -112,7 +112,17 @@ export default function Footer() {
             <div className="text-gray-400 text-sm">
               © {currentYear} Rydelight. All rights reserved.
             </div>
-
+            <nav aria-label="Legal" className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
+              <Link href="/privacy/" className="text-gray-400 transition-colors hover:text-white">
+                Privacy Policy
+              </Link>
+              <Link href="/terms/" className="text-gray-400 transition-colors hover:text-white">
+                Terms &amp; Conditions
+              </Link>
+              <Link href="/cancellation/" className="text-gray-400 transition-colors hover:text-white">
+                Cancellation Policy
+              </Link>
+            </nav>
           </div>
         </div>
       </div>

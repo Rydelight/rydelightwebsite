@@ -158,7 +158,7 @@ export default function Services() {
                   ))}
                 </div>
                 <p className="mt-3 text-xs leading-relaxed text-white/65">
-                  <span aria-hidden="true">*</span> Special beverage requests may carry an additional fee.
+                  <span aria-hidden="true">*</span> Beverages stocked in the vehicle&apos;s refrigerator are included with your ride. Special requests for additional beverages may carry an additional fee.
                 </p>
               </div>
               

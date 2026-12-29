@@ -22,5 +22,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
+    {
+      url: `${siteUrl}/privacy`,
+      lastModified: new Date('2026-12-29'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
+      url: `${siteUrl}/terms`,
+      lastModified: new Date('2026-12-29'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
+      url: `${siteUrl}/cancellation`,
+      lastModified: new Date('2026-12-29'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
   ]
 }
