@@ -4,7 +4,7 @@
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Mail, MapPin, Clock } from 'lucide-react';
+import { Mail, MapPin, Clock, MessageSquare } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -48,6 +48,15 @@ export default function Footer() {
                   className="text-gray-300 hover:text-white transition-colors"
                 >
                   booking@rydelight.com
+                </a>
+              </div>
+              <div className="flex items-center space-x-3">
+                <MessageSquare className="w-5 h-5 text-[#0091ea]" />
+                <a
+                  href="sms:+18447933544"
+                  className="text-gray-300 hover:text-white transition-colors"
+                >
+                  Text 844-Rydelight (844-793-3544)
                 </a>
               </div>
               <div className="flex items-center space-x-3">

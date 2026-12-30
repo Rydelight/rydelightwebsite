@@ -8,7 +8,7 @@ declare global {
   }
 }
 
-type CtaType = 'booking' | 'phone' | 'email' | 'chat'
+type CtaType = 'booking' | 'phone' | 'text' | 'email' | 'chat'
 
 export function trackCta(ctaType: CtaType, ctaLocation: string) {
   if (typeof window === 'undefined' || typeof window.gtag !== 'function') {
@@ -23,6 +23,7 @@ export function trackCta(ctaType: CtaType, ctaLocation: string) {
 
 function getCtaType(href: string): CtaType | null {
   if (href.startsWith('tel:')) return 'phone'
+  if (href.startsWith('sms:')) return 'text'
   if (href.startsWith('mailto:')) return 'email'
   if (href.startsWith('https://customer.moovs.app/rydelight/new/info')) {
     return 'booking'

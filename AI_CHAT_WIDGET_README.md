@@ -255,7 +255,7 @@ If your pricing changes, update the calculations in `app/api/chat/route.ts`:
 
 For questions or issues:
 - **Email:** booking@rydelight.com
-- **Phone:** (469) 919-0519
+- **Phone / text:** 844-Rydelight (844-793-3544) — texting preferred
 
 ## Future Enhancements
 

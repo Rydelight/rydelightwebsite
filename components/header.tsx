@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import Image from 'next/image'
-import { Mail, Menu, Phone, X } from 'lucide-react'
+import { Mail, Menu, MessageSquare, Phone, X } from 'lucide-react'
 
 const navItems = [
   { name: 'About', href: '/#about' },
@@ -84,12 +84,21 @@ export default function Header() {
 
             <div className="hidden items-center gap-3 lg:flex">
               <a
-                href="tel:4699190519"
-                aria-label="Call Rydelight at 469 919 0519"
+                href="sms:+18447933544"
+                aria-label="Text Rydelight at 844-793-3544 (844-Rydelight)"
+                title="Text 844-Rydelight (844-793-3544)"
                 className="rounded-lg p-2 text-gray-200 transition-colors hover:bg-white/10 hover:text-[#0091ea] xl:flex xl:items-center xl:gap-2 xl:px-0"
               >
+                <MessageSquare className="h-4 w-4" aria-hidden="true" />
+                <span className="hidden text-sm xl:inline">Text 844-Rydelight</span>
+              </a>
+              <a
+                href="tel:+18447933544"
+                aria-label="Call Rydelight at 844-793-3544 (844-Rydelight)"
+                title="Call 844-Rydelight (844-793-3544)"
+                className="rounded-lg p-2 text-gray-200 transition-colors hover:bg-white/10 hover:text-[#0091ea]"
+              >
                 <Phone className="h-4 w-4" aria-hidden="true" />
-                <span className="hidden text-sm xl:inline">(469) 919-0519</span>
               </a>
               <a
                 href="mailto:booking@rydelight.com"
@@ -159,11 +168,18 @@ export default function Header() {
 
                 <div className="space-y-3 border-t border-gray-200 pt-4">
                   <a
-                    href="tel:4699190519"
+                    href="sms:+18447933544"
+                    className="flex items-center gap-3 rounded-md px-3 py-2 text-gray-700 transition-colors hover:bg-gray-50 hover:text-[#0091ea]"
+                  >
+                    <MessageSquare className="h-5 w-5" aria-hidden="true" />
+                    <span>Text 844-Rydelight (844-793-3544)</span>
+                  </a>
+                  <a
+                    href="tel:+18447933544"
                     className="flex items-center gap-3 rounded-md px-3 py-2 text-gray-700 transition-colors hover:bg-gray-50 hover:text-[#0091ea]"
                   >
                     <Phone className="h-5 w-5" aria-hidden="true" />
-                    <span>(469) 919-0519</span>
+                    <span>Call 844-Rydelight (844-793-3544)</span>
                   </a>
                   <a
                     href="mailto:booking@rydelight.com"

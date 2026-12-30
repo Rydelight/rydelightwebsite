@@ -53,10 +53,10 @@ const organizationStructuredData = {
   url: siteUrl,
   logo: `${siteUrl}/images/LogoSquareTransparent.png`,
   email: 'booking@rydelight.com',
-  telephone: '+14699190519',
+  telephone: '+18447933544',
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '+14699190519',
+    telephone: '+18447933544',
     contactType: 'customer service',
     email: 'booking@rydelight.com',
     availableLanguage: 'English',

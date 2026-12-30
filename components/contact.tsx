@@ -20,6 +20,13 @@ export default function Contact() {
       action: 'mailto:booking@rydelight.com',
     },
     {
+      icon: MessageSquare,
+      title: 'Text Us',
+      details: '844-Rydelight (844-793-3544)',
+      description: 'Fastest way to reach us for quick questions and day-of updates — the same line also takes calls',
+      action: 'sms:+18447933544',
+    },
+    {
       icon: Clock,
       title: 'Service Hours',
       details: 'Availability Confirmed at Booking',
@@ -109,14 +116,24 @@ export default function Contact() {
               <p className="text-gray-300 mb-4">
                 We prefer email communication for booking inquiries and questions. 
                 This allows us to provide detailed responses and maintain accurate records.
+                For quick questions, texting 844-Rydelight is the fastest way to reach us.
               </p>
-              <a
-                href="mailto:booking@rydelight.com"
-                className="inline-flex items-center space-x-2 text-[#0091ea] hover:text-blue-300 font-medium transition-colors"
-              >
-                <Mail className="w-4 h-4" />
-                <span>Send us an email</span>
-              </a>
+              <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-6">
+                <a
+                  href="mailto:booking@rydelight.com"
+                  className="inline-flex items-center space-x-2 text-[#0091ea] hover:text-blue-300 font-medium transition-colors"
+                >
+                  <Mail className="w-4 h-4" />
+                  <span>Send us an email</span>
+                </a>
+                <a
+                  href="sms:+18447933544"
+                  className="inline-flex items-center space-x-2 text-[#0091ea] hover:text-blue-300 font-medium transition-colors"
+                >
+                  <MessageSquare className="w-4 h-4" />
+                  <span>Text 844-Rydelight (844-793-3544)</span>
+                </a>
+              </div>
             </motion.div>
           </motion.div>
 
